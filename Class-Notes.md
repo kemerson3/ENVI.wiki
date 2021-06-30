@@ -1,5 +1,40 @@
 <u><b>R, 6-24-2021 </u></b> <br>
 <b>Class Notes: </b><br>
+Excel and Standard Deviation
++ Mean = 1/n SUM/n* x(n) in summation notation
++ Standard deviation (S^2) = 1/n SUM/n* (Xn - m)^2 (second moment)
++ (S^3) = 1/n SUM/n* (Xn - m)^3  (3rd moment, skewness) captures skew of data like in a bell curve
++ (S^4) = 1/n SUM/n* (Xn - m)^4 (4th moment, kertosis, flatness factor)
+
++ Two options in excel
++ St dev.P for population standard deviation
++ St dev.S for sample which is bias corrected
++ Why are there 2 stdevs? 1-n is a bias corrected in st dev.s
++ Yi = Xi-m/s this is how you normalize data 
+
+RStudio
++ In console: install packages e1071 and tidyverse
++ setwd("C:/Users/kjeme/downloads") in script
++ Set your data: data <- read.csv(2622217.csv) puts your data in the environment
++ Data <-read_csv("FILE NAME.csv") vs Data_test <-read_csv("FILE NAME.csv") the underscore is a newer version
+
++ To get to specific columns within your data, in the script type in data$TOBS (TOBS is what it is in the excel file)
++ To find mean: m <- mean(data$TOBS)
++ Gives you error essentially
++ Need to add m <- mean(data$TOBS, na.rm = TRUE)
++ This stands for the NAs or empty cells within the data
++ Run it and we get the same mean value we calculated in excel
++ To find stdev: s <- sd(data$TOBS, NA.rm = TRUE)
+		
++ Because we loaded e1071 we have skewness
++ Sk <- skewness(data$TOBS, NA.rm = TRUE)
++ kr <- kurtosis(data$TOBS, NA.rm = TRUE)
++ h <- hist(data$TOBS)
++ This gives you a histogram in the plots section
+
+
+<u><b>R, 6-24-2021 </u></b> <br>
+<b>Class Notes: </b><br>
 Create an online social media presence through:
 + ORCID: Differentiate publications and locate researchers after name changes, etc
 + LinkedIn: Up to date, important for networking and recognition during job searches and interviews
