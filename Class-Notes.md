@@ -1,4 +1,4 @@
-<u><b>R, 6-29-2021 </u></b> <br>
+<u><b>R, 7-1-2021 </u></b> <br>
 <b>Class Notes: </b><br>
 
 + RStudio Code
