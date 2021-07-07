@@ -1,4 +1,24 @@
-<u><b>R, 6-24-2021 </u></b> <br>
+<u><b>R, 6-29-2021 </u></b> <br>
+<b>Class Notes: </b><br>
+
++ RStudio Code
++ library(readr)
++ library(dplyr)
++ library(tidyr)
++ library(lubridate)
+
++ double equals sign is a test of equality
++ logical operators: ==, <, <=, >, >=, != is not equal
+
++ types of brackets:
++ () for input functions
++ [] locations
++ {} loop commands
++ for (i in 1:10) {
++ loop commands
++ %>% is our pipe command
+
+<u><b>R, 6-29-2021 </u></b> <br>
 <b>Class Notes: </b><br>
 Excel and Standard Deviation
 + Mean = 1/n SUM/n* x(n) in summation notation
