@@ -9,6 +9,17 @@
 + hist(file$column) = make a histogram of data using specific columns of data
 + c() = concatinate: pile data on top of each other
 + ggplot() = create a plot, graph etc of your data that you can edit and spruce up later
++ ggplot(annual, aes(x = hydro.y, y = total) ) +
+      geom_bar(stat = "identity", fill = "steelblue") +
+      ggtitle ("Annual Precipitation at Albasini Dam, South Africa") +
+      theme(plot.title = element_text(face = "bold", size = (13), colour = "steelblue4")) +
+      labs(x = "Year", y = "Annual Precipitation (mm)") +
+      theme(panel.background = element_rect(fill = "white", colour = "black")) +
+      theme(aspect.ratio = 1) +
+      theme(axis.text = element_text(face = "plain", size = 11)) 
+      theme(axis.title = element_text(face = "bold", size = 12)): Example code to make a nice bar graph in ggplot with labeled and colored axis and titles. Example from final homework.
+
+
 + file.chose() = allows you to search for a specific file when running a command
 + read_csv = read a file into Rstduio. May need to install readr package
 + head(file) = preview first few lines of data in the terminal
@@ -21,4 +32,19 @@
 + summary (PCA1): Gives us all of our PCA values, rotations and loading factors
 + pca.value <- pca1$x : Gets our REGR scores from the PCA summary
 + t.test(df1, df2): runs a ttest on two sets of data
++ df$column <- ymd(df$column): part of lubridate package that organizes time
++ group_by(): allows you to group together data of interest when assigning to a new data frame
++ na.rm = TRUE: a way to remove NAs from data frames so they arent accounted for when analyzing 
++ mutate(): allows us to add new things to the data frame while not removing existing data
++ sd(): command to conduct standard deviation on a data frame
++ geom_errorbar(aes(ymin = prcp-std, ymax = prcp+std), width = .1, position = position_dodge(.9)): example of code used in the final homework to add error bars that in this case are stdeviation
++ rename(): rename a column in a data frame
++ cols_align(): align information in a column 
++  geom_histogram(binwidth = 1, fill = "steelblue"): example code to make and fill a histogram in ggplot
++ for (i in 2:ncol(baseline)) {
+  if (str_detect(baseline[1,i],"%")) {
+    baseline[,i] <-as.numeric(strsplit(c(baseline[[i]]), "%"))
+  }
+}: example of a for loop from final data project that allowed e to detect a % sign in multiple columns of my data frame and turn them into real numbers for analysis
++ 
 
