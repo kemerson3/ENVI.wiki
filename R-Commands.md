@@ -15,3 +15,10 @@
 + tail(file) = preview last several lines
 + mean() and sd() = mean and standard dev
 + %>% = pipe operator. more code to follow in the chunk
++ new data frame <- data frame drawing from %>%
+       select(): allows to select specific columns to add to a new data frame
++ pca1 <- prcomp(df, center = TRUE, scale. = TRUE): Tool to run PCA analysis
++ summary (PCA1): Gives us all of our PCA values, rotations and loading factors
++ pca.value <- pca1$x : Gets our REGR scores from the PCA summary
++ t.test(df1, df2): runs a ttest on two sets of data
+
