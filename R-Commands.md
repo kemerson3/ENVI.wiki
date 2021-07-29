@@ -1,4 +1,4 @@
-+ # is a comment flag. Useful to write yourself notes when you dont look at a project for a while
++ hashtag is a comment flag. Useful to write yourself notes when you dont look at a project for a while
 + rm(data_test) = remove the data. Can also clear variables/data from the environment with the broom icon
 + setwd = in terminal. This sets your working directory
 + cd = change directory in the terminal. allows you to change your wd
