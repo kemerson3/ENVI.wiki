@@ -29,7 +29,7 @@ Excel and Standard Deviation
 + Two options in excel
 + St dev.P for population standard deviation
 + St dev.S for sample which is bias corrected
-+ Why are there 2 stdevs? 1-n is a bias corrected in st dev.s
++ Why are there 2 stdevs? n-1 is a bias corrected in st dev.s
 + Yi = Xi-m/s this is how you normalize data 
 
 RStudio
