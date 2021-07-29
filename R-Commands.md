@@ -50,9 +50,9 @@
 for (t in 1:nrow(hfp)) {
   j <- ceiling(hfp$dir[t]/10)
   i <- ceiling(hfp$spd[t]/2)
-  # if(k >6) { brute force correction for speeds over 12m/s
-  #   k <- 6
-  # }
+   if(k >6) { brute force correction for speeds over 12m/s
+     k <- 6
+   }
   wind[i,j] <- wind[i,j] + 1 : example from wind rose:HFP that turned data into an array and allowed us to brute force correct our variables when we wanted to bin our data
 
 + rep(): repeat
