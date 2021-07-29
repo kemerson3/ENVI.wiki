@@ -46,5 +46,22 @@
     baseline[,i] <-as.numeric(strsplit(c(baseline[[i]]), "%"))
   }
 }: example of a for loop from final data project that allowed e to detect a % sign in multiple columns of my data frame and turn them into real numbers for analysis
-+ 
++ wind <- array(0, dim = c(speed.bins, dir.bins))
+for (t in 1:nrow(hfp)) {
+  j <- ceiling(hfp$dir[t]/10)
+  i <- ceiling(hfp$spd[t]/2)
+  # if(k >6) { #brute force correction for speeds over 12m/s
+  #   k <- 6
+  # }
+  wind[i,j] <- wind[i,j] + 1 : example from wind rose:HFP that turned data into an array and allowed us to brute force correct our variables when we wanted to bin our data
+
++ rep(): repeat
++ rose <- data.frame(): align data for ggplot to make a rose graph
++ ggplot(rose,)
++ model5=glm(pm25~april_2020 + precip, data = lincoln_daily, family = Gamma(link = "log"))
+summary(model5)
+confint(model5): example of a glm. family has to do with the distribution of your data. link tells us if the data is log transformed or not. Summary gives us the results of the glm. 
++ model1=lm(pm25log~april_2020 + precip, data = lincoln_daily) 
+summary(model1)
+confint(model1): example of a lm and how it differs from glm
 
